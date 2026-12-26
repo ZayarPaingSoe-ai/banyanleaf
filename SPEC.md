@@ -152,14 +152,22 @@ Serialized as canonical UTF-8 JSON with `sort_keys=True`, `separators=(",", ":")
 ## 5. SQLite Schema & Android 11 Unspaced-Script Search
 
 ### 5.1 Deterministic SQLite Build Pragmas
-Before creating tables:
+To guarantee bit-for-bit reproducible `content.sqlite`, `.blpack`, and `.bllang` archives across runs, the builder enforces:
 ```sql
 PRAGMA page_size = 4096;
 PRAGMA journal_mode = DELETE;
 PRAGMA encoding = 'UTF-8';
 PRAGMA foreign_keys = ON;
 ```
-Rows are inserted in deterministic primary-key / sorted order. After population, FTS5 indexes are built via `INSERT INTO <fts_table>(<fts_table>) VALUES('rebuild');` and finalized with `VACUUM;` and `PRAGMA journal_mode = DELETE;` so identical inputs always yield bit-for-bit identical `content.sqlite` bytes. No wall-clock timestamps or random IDs are stored in SQLite.
+1. Execute `PRAGMA journal_mode = DELETE;` (no `-wal` / `-shm` sidecar files) and fixed `PRAGMA page_size = 4096;` **before** any `CREATE TABLE` statement.
+2. Insert all rows in deterministic sorted primary-key order across **every** table:
+   - `sections`: sorted by `id`
+   - `aliases`: sorted by `(alias_term, lang_code, section_id)`
+   - `shelters`: sorted by `id`
+   - `section_translations`: sorted by `(pack_id, section_id, lang_code)`
+   - `phrasebook`: sorted by `phrase_id`
+3. **Prohibit** runtime timestamp defaults or non-deterministic expressions (`CURRENT_TIMESTAMP`, `datetime('now')`, `strftime(...)`) inside SQLite rows, column defaults, or triggers. No wall-clock timestamps or random IDs may be stored in SQLite.
+4. Rebuild FTS5 indexes once after all inserts via `INSERT INTO <fts_table>(<fts_table>) VALUES('rebuild');`, commit, run `VACUUM;`, and confirm `PRAGMA journal_mode = DELETE;` before closing so output `.sqlite` bytes are strictly identical across runs.
 
 ### 5.2 Base Pack (`.blpack`) DDL
 ```sql

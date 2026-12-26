@@ -1,0 +1,7 @@
+phrase_id,category,icon_key,lang_code,text_local,phonetic_guide,audio_file
+phr_my_bleeding,first_aid,bandage,my,သွေးတိတ်အောင် အဝတ်သန့်ဖြင့် ဖိထားပါ,thwe teit aung a-wut thant phyit hpei hta ba,phr_my_bleeding.opus
+phr_my_help,emergency,sos,my,အရေးပေါ် ကယ်ပါ၊ ဆေးခန်း ဘယ်မှာလဲ,"a-ye-baw kel ba, hse-gan beh hma leh",phr_my_help.opus
+phr_my_water,safe_water,water_drop,my,သောက်ရေကို ဆူအောင်ကျိုချက်ပါ,thauk-yay go hsu aung kyo chet ba,phr_my_water.opus
+phr_th_bleeding,first_aid,bandage,th,ใช้ผ้าสะอาดกดแผลเพื่อห้ามเลือด,chai pha sa-at kot phlae phuea ham lueat,phr_th_bleeding.opus
+phr_th_help,emergency,sos,th,ช่วยด้วย ฉุกเฉิน โรงพยาบาลอยู่ที่ไหน,chuai duai chuk-choen rong-pha-ya-ban yu thi nai,phr_th_help.opus
+phr_th_water,safe_water,water_drop,th,ต้มน้ำให้เดือดก่อนดื่ม,tom nam hai dueat kon duem,phr_th_water.opus

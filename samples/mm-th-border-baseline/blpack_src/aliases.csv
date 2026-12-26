@@ -1,0 +1,23 @@
+alias_term,lang_code,section_id
+bleeding,en,severe_bleeding_trauma
+blood,en,severe_bleeding_trauma
+boil water,en,safe_water_ors
+cholera,en,waterborne_camp_hygiene
+dat sar,my-latn,safe_water_ors
+diarrhea,en,safe_water_ors
+diarrhoea,en,waterborne_camp_hygiene
+evacuate,en,evacuation_shelter
+first aid,en,severe_bleeding_trauma
+flood,en,evacuation_shelter
+ham lueat,th-latn,severe_bleeding_trauma
+handwashing,en,waterborne_camp_hygiene
+hygiene,en,waterborne_camp_hygiene
+landslide,en,evacuation_shelter
+nam thuam,th-latn,evacuation_shelter
+ors,en,safe_water_ors
+oral rehydration,en,safe_water_ors
+safe water,en,safe_water_ors
+shelter,en,evacuation_shelter
+thwe htwe,my-latn,severe_bleeding_trauma
+trauma,en,severe_bleeding_trauma
+yee gyi,my-latn,evacuation_shelter

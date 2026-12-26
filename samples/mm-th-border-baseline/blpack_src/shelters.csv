@@ -1,0 +1,5 @@
+id,name,region,lat,lon,hazard_safe,capacity,phone,notes
+shl_mae_sot_01,Sample High-Ground School Shelter,Tak Province (TH),16.7160,98.5700,"evacuation,flood,shelter",300,+66-00-000-0001,SAMPLE DATA - NOT FOR LIVE DISPATCH
+shl_mae_ramat_02,Sample Community Hall Relief Point,Tak Province (TH),16.9760,98.5160,"evacuation,flood,landslide,shelter",180,+66-00-000-0002,SAMPLE DATA - NOT FOR LIVE DISPATCH
+shl_myawaddy_03,Sample Riverside Hilltop Pagoda,Kayin State (MM),16.6890,98.5080,"evacuation,flood,shelter",250,+95-00-000-0003,SAMPLE DATA - NOT FOR LIVE DISPATCH
+shl_phop_phra_04,Sample Border Health Post Annex,Tak Province (TH),16.3860,98.6940,"first_aid,safe_water,shelter",120,+66-00-000-0004,SAMPLE DATA - NOT FOR LIVE DISPATCH

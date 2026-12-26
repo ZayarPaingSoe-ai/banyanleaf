@@ -1,0 +1,16 @@
+pack_id: mm-th-border-baseline-th-my
+target_pack_id: mm-th-border-baseline-en
+version: "0.1.0"
+lang: my,th
+published_utc: "2026-01-15T00:00:00Z"
+expires_utc: "2027-01-15T00:00:00Z"
+min_app_version: "0.1.0"
+hazards:
+  - evacuation
+  - first_aid
+  - flood
+  - landslide
+  - safe_water
+  - shelter
+  - trauma
+  - waterborne_hygiene

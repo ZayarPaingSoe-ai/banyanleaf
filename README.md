@@ -14,7 +14,8 @@ It compiles human-verified multilingual hazard guidance and low-bitrate Opus aud
 BanyanLeaf separates software licensing from humanitarian content licensing:
 
 - **Software source code** (`src/banyanleaf/`, `tests/`, packaging/tooling scripts): [Apache License 2.0](LICENSE-APACHE) (`Apache-2.0`).
-- **Open specifications, schemas, taxonomies, and DRR guidance content** (`SPEC.md`, `GOVERNANCE.md`, `samples/`): [CC0 1.0 Universal](LICENSE-CC0) (`CC0-1.0`).
+- **Open specifications, pack schemas, and dummy test fixtures** (`SPEC.md`, `GOVERNANCE.md`, schemas, and synthetic `samples/` fixtures): [CC0 1.0 Universal](LICENSE-CC0) (`CC0-1.0`).
+- **Partner agency disaster manuals and translations (downstream):** Real disaster manuals and verified translations published by partner humanitarian agencies may remain licensed under **CC BY 4.0** to preserve institutional attribution and provenance.
 
 Use of the **BanyanLeaf** name, `.blpack`/`.bllang` marks, and trust-list endorsements is governed by [TRADEMARK.md](TRADEMARK.md).
 
