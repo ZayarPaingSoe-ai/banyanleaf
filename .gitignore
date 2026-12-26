@@ -1,0 +1,34 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & build artifacts
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test & static analysis caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local demo & compiled scratch outputs
+demo_out/
+*.blpack
+*.bllang
+!samples/**/*.blpack
+!samples/**/*.bllang
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banyanleaf"
+version = "0.1.0"
+description = "Offline-first signed Disaster Risk Reduction (DRR) pack compiler, PDF draft extractor, and Ed25519 verifier."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE-APACHE", "LICENSE-CC0"]
+dependencies = [
+    "cryptography>=42.0.0",
+    "PyYAML>=6.0.1",
+    "PyMuPDF>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+thai = [
+    "pythainlp>=5.0.0",
+]
+
+[project.scripts]
+banyanleaf = "banyanleaf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
